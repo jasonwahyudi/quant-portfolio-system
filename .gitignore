@@ -1,0 +1,5 @@
+portfolio.xlsx
+config/config.py
+__pycache__/
+*.pyc
+.DS_Store
